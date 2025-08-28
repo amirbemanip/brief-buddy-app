@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760390409296",
+    "project_id": "brief-buddy-8b422",
+    "storage_bucket": "brief-buddy-8b422.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760390409296:android:8bb872987112f10f36c555",
+        "android_client_info": {
+          "package_name": "com.example.brief_buddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs3I1h4DAaq1mmz9DuyJtmu-oqxlbHOPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
